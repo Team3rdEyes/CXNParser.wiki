@@ -9,7 +9,9 @@ The note types in the game are as follows:
 * Nova (Similar to a hit, but scores more) [5->7n points]
 
 For example if a song got [422, 48, 348, 66, 75] notes, and n = 500, 
+
 The 100% score is 790000
+
 The **FULL** score is 865000 (109.49%)
 
 
